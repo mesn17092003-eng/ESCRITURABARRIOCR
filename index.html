@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#24445a">
+<meta name="description" content="Un mensaje de las Escrituras para acompañarte según cómo te sientes.">
+<title>Un mensaje para tu corazón</title>
+<style>
+:root{--ink:#263746;--blue:#24445a;--paper:#f5f2eb;--white:#fff;--muted:#657783}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(135deg,#24445a,#52758a);color:white;text-align:center;padding:34px 18px 38px}
+header h1{margin:0 0 8px;font-size:clamp(1.7rem,5vw,2.35rem)}header p{margin:0;opacity:.94}
+main{width:min(920px,100%);margin:auto;padding:26px 17px 42px}
+.intro{text-align:center;margin-bottom:22px}.intro h2{margin:0 0 8px;color:var(--blue)}.intro p{color:var(--muted);margin:0}
+.emotions{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.emotion{border:0;border-radius:17px;padding:23px 10px;min-height:105px;font-size:1.05rem;font-weight:750;color:#263746;cursor:pointer;box-shadow:0 3px 10px #172b3b12;transition:transform .15s,box-shadow .15s}
+.emotion:hover,.emotion:focus-visible{transform:translateY(-3px);box-shadow:0 7px 18px #172b3b20;outline:3px solid #24445a44}
+.feliz{background:#ffe6a6}.triste{background:#c9e0f2}.emocionado{background:#ffd0b5}.enojado{background:#f4baba}.confundido{background:#dfd0f1}.agradecido{background:#c7e6cf}
+#resultado{display:none;margin-top:25px;background:white;border-radius:20px;padding:clamp(22px,5vw,38px);box-shadow:0 8px 28px #172b3b12;text-align:center}
+#tituloEmocion{color:var(--blue);margin:0 0 18px;font-size:1.45rem}
+#mensaje{font-family:Georgia,serif;font-size:clamp(1.2rem,3vw,1.55rem);line-height:1.55;margin:0 auto 16px;max-width:700px}
+#referencia{font-weight:750;color:#385c70;margin:0 0 8px}
+#tipo{font-size:.85rem;color:var(--muted);margin:0 0 18px}
+.reflexion{background:#f4f7f8;border-left:4px solid #7897a8;padding:14px 16px;border-radius:8px;text-align:left;margin:18px 0}
+.reflexion strong{display:block;margin-bottom:5px;color:var(--blue)}
+.actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
+.action{border:0;border-radius:10px;background:var(--blue);color:white;padding:12px 17px;font-weight:650;cursor:pointer}
+.action.secondary{background:#e8eef1;color:var(--blue)}.action:hover{filter:brightness(.94)}
+#status{text-align:center;color:#8a5726;margin:14px 0;min-height:1.2em;font-size:.9rem}
+.qr{margin-top:32px;padding:23px;background:white;border-radius:17px;text-align:center}
+.qr h3{margin:0 0 7px}.qr p{margin:0;color:var(--muted);font-size:.92rem}
+#qr{display:flex;justify-content:center;margin:17px auto;min-height:0}
+footer{text-align:center;background:#203c50;color:#eaf0f3;padding:20px;font-size:.85rem}
+@media(max-width:600px){.emotions{grid-template-columns:repeat(2,1fr)}.emotion{min-height:92px;padding:18px 8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Un mensaje para tu corazón ❤️</h1>
+  <p>Siempre hay un mensaje de Dios para ti.</p>
+</header>
+<main>
+  <section class="intro">
+    <h2>¿Cómo te sientes hoy?</h2>
+    <p>Elige una emoción y recibe una escritura o enseñanza para meditar.</p>
+  </section>
+  <section class="emotions" aria-label="Selecciona una emoción">
+    <button class="emotion feliz" data-emotion="feliz">😊 Feliz</button>
+    <button class="emotion triste" data-emotion="triste">😢 Triste</button>
+    <button class="emotion emocionado" data-emotion="emocionado">🤩 Emocionado</button>
+    <button class="emotion enojado" data-emotion="enojado">😡 Enojado</button>
+    <button class="emotion confundido" data-emotion="confundido">😕 Confundido</button>
+    <button class="emotion agradecido" data-emotion="agradecido">❤️ Agradecido</button>
+  </section>
+
+  <section id="resultado" aria-live="polite">
+    <h2 id="tituloEmocion"></h2>
+    <p id="mensaje"></p>
+    <p id="referencia"></p>
+    <p id="tipo"></p>
+    <div class="reflexion"><strong>Para reflexionar</strong><span id="pregunta"></span></div>
+    <div class="actions">
+      <button class="action" id="otra">Otra cita ↻</button>
+      <button class="action" id="compartir">Compartir 📲</button>
+      <button class="action secondary" id="leer">Leer fuente ↗</button>
+      <button class="action secondary" id="volver">Volver</button>
+    </div>
+  </section>
+  <p id="status" role="status"></p>
+  <section class="qr">
+    <h3>Comparte esta experiencia</h3>
+    <p>Cuando publiques la página, genera aquí un QR con su dirección.</p>
+    <div id="qr"></div>
+    <button class="action" id="generarQR">Generar código QR</button>
+  </section>
+</main>
+<footer>
+  <p>Un mensaje para tu corazón</p>
+  <p>Fe · Esperanza · Amor · Jesucristo</p>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+let database = {};
+let activeEmotion = "";
+let activeQuote = null;
+let historyByEmotion = {};
+const labels = {
+  feliz:"😊 Cuando estás feliz", triste:"😢 Cuando estás triste",
+  emocionado:"🤩 Cuando estás emocionado", enojado:"😡 Cuando estás enojado",
+  confundido:"😕 Cuando estás confundido", agradecido:"❤️ Cuando estás agradecido"
+};
+const statusEl = document.getElementById("status");
+
+async function loadQuotes(){
+  try{
+    const response = await fetch("./citas.json");
+    if(!response.ok) throw new Error("No se pudo leer citas.json");
+    database = await response.json();
+    const total = Object.values(database).reduce((sum,list)=>sum+list.length,0);
+    statusEl.textContent = `Colección cargada: ${total} mensajes disponibles.`;
+  }catch(error){
+    statusEl.textContent = "No se pudo cargar citas.json. Abre la página desde un servidor o publícala junto con ese archivo.";
+  }
+}
+function chooseEmotion(emotion){
+  const quotes = database[emotion] || [];
+  if(!quotes.length){statusEl.textContent="No hay mensajes disponibles para esta emoción.";return;}
+  activeEmotion = emotion;
+  document.getElementById("resultado").style.display="block";
+  document.getElementById("tituloEmocion").textContent=labels[emotion];
+  showRandomQuote();
+  document.getElementById("resultado").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function showRandomQuote(){
+  const quotes = database[activeEmotion] || [];
+  if(!quotes.length)return;
+  if(!historyByEmotion[activeEmotion])historyByEmotion[activeEmotion]=[];
+  if(historyByEmotion[activeEmotion].length>=quotes.length)historyByEmotion[activeEmotion]=[];
+  const available=quotes.map((q,i)=>({q,i})).filter(x=>!historyByEmotion[activeEmotion].includes(x.i));
+  const picked=available[Math.floor(Math.random()*available.length)];
+  historyByEmotion[activeEmotion].push(picked.i);
+  activeQuote=picked.q;
+  document.getElementById("mensaje").textContent="“"+activeQuote.texto+"”";
+  document.getElementById("referencia").textContent=activeQuote.referencia;
+  document.getElementById("tipo").textContent=activeQuote.fuente;
+  document.getElementById("pregunta").textContent=activeQuote.reflexion || "¿Cómo puedes aplicar este principio hoy?";
+}
+document.querySelectorAll("[data-emotion]").forEach(button=>button.addEventListener("click",()=>chooseEmotion(button.dataset.emotion)));
+document.getElementById("otra").addEventListener("click",showRandomQuote);
+document.getElementById("volver").addEventListener("click",()=>{
+  document.getElementById("resultado").style.display="none";activeEmotion="";
+});
+document.getElementById("leer").addEventListener("click",()=>{
+  if(activeQuote?.url)window.open(activeQuote.url,"_blank","noopener,noreferrer");
+});
+document.getElementById("compartir").addEventListener("click",async()=>{
+  if(!activeQuote)return;
+  const message=`${activeQuote.texto}\n${activeQuote.referencia}\n${activeQuote.fuente}\n\nPara reflexionar: ${activeQuote.reflexion}`;
+  try{
+    if(navigator.share)await navigator.share({title:"Un mensaje para tu corazón",text:message});
+    else if(navigator.clipboard){await navigator.clipboard.writeText(message);statusEl.textContent="Mensaje copiado. Ya puedes compartirlo.";}
+    else window.open("https://wa.me/?text="+encodeURIComponent(message),"_blank");
+  }catch(e){/* El usuario pudo cancelar el menú de compartir. */}
+});
+document.getElementById("generarQR").addEventListener("click",()=>{
+  const host=document.getElementById("qr");host.innerHTML="";
+  if(location.protocol==="file:"){statusEl.textContent="Primero publica la página en Internet; el QR debe apuntar a una dirección pública.";return;}
+  if(typeof QRCode==="undefined"){statusEl.textContent="No se pudo cargar el generador QR. Comprueba tu conexión.";return;}
+  new QRCode(host,{text:location.href,width:190,height:190,correctLevel:QRCode.CorrectLevel.H});
+});
+loadQuotes();
+</script>
+</body>
+</html>

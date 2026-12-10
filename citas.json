@@ -1,0 +1,854 @@
+{
+  "feliz": [
+    {
+      "texto": "Este es el día que hizo Jehová; nos gozaremos y alegraremos en él.",
+      "referencia": "Salmos 118:24",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué bendición de hoy puedes reconocer y disfrutar?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/118?lang=spa"
+    },
+    {
+      "texto": "El fruto del Espíritu es amor, gozo, paz…",
+      "referencia": "Gálatas 5:22",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes compartir hoy ese gozo con otra persona?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/5?lang=spa"
+    },
+    {
+      "texto": "Los hombres existen para que tengan gozo.",
+      "referencia": "2 Nefi 2:25",
+      "fuente": "Libro de Mormón",
+      "reflexion": "¿De qué manera te ayuda Jesucristo a encontrar gozo duradero?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2?lang=spa"
+    },
+    {
+      "texto": "Adán cayó para que los hombres existiesen; y existen los hombres para que tengan gozo.",
+      "referencia": "2 Nefi 2:25",
+      "fuente": "Libro de Mormón",
+      "reflexion": "¿Qué diferencia hay entre un momento feliz y el gozo que viene de Dios?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2?lang=spa"
+    },
+    {
+      "texto": "Alma se llenó de un gozo sumamente grande por el éxito de sus hermanos.",
+      "referencia": "Alma 17:4",
+      "fuente": "Libro de Mormón — extracto breve",
+      "reflexion": "¿El progreso de quién puedes celebrar sinceramente?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/17?lang=spa"
+    },
+    {
+      "texto": "Regocijaos y alegraos, porque grande será vuestro galardón en los cielos.",
+      "referencia": "3 Nefi 12:12",
+      "fuente": "Libro de Mormón — extracto breve",
+      "reflexion": "¿Qué esperanza eterna puede ayudarte a mantener la alegría?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/12?lang=spa"
+    },
+    {
+      "texto": "De cierto os digo que los hombres deben estar anhelosamente empeñados en una causa buena.",
+      "referencia": "Doctrina y Convenios 58:27",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿Qué buena causa te entusiasma apoyar hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/58?lang=spa"
+    },
+    {
+      "texto": "Los hombres deben dar gracias al Señor su Dios en todas las cosas.",
+      "referencia": "Doctrina y Convenios 59:7",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿Cómo puede la gratitud aumentar tu alegría?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/59?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: el gozo verdadero no depende solo de las circunstancias; se fortalece al vivir el evangelio de Jesucristo.",
+      "referencia": "Russell M. Nelson, «El gozo y la supervivencia espiritual», conferencia general, octubre de 2016",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Qué decisión pequeña puede acercarte hoy al gozo centrado en Cristo?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2016/10/joy-and-spiritual-survival?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: cultivar una actitud de gratitud ayuda a reconocer la mano de Dios incluso en los días comunes.",
+      "referencia": "Dieter F. Uchtdorf, «Agradecidos en cualquier circunstancia», conferencia general, abril de 2014",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Qué puedes agradecer hoy aunque no todo sea perfecto?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2014/04/grateful-in-any-circumstances?lang=spa"
+    },
+    {
+      "texto": "Alégrense y gócense las naciones; porque juzgarás los pueblos con equidad.",
+      "referencia": "Salmos 67:4",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El corazón alegre hermosea el rostro.",
+      "referencia": "Proverbios 15:13",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Gozaos con los que se gozan.",
+      "referencia": "Romanos 12:15",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Regocijaos en el Señor siempre.",
+      "referencia": "Filipenses 4:4",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "La alegría del corazón es vida del hombre.",
+      "referencia": "Eclesiástico 30:22",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Alegraos, justos, en Jehová; y alabad la memoria de su santidad.",
+      "referencia": "Salmos 97:12",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Jehová ha hecho grandes cosas con nosotros; estaremos alegres.",
+      "referencia": "Salmos 126:3",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El gozo de Jehová es vuestra fortaleza.",
+      "referencia": "Nehemías 8:10",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Servid a Jehová con alegría.",
+      "referencia": "Salmos 100:2",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El fruto del Espíritu es amor, gozo y paz.",
+      "referencia": "Gálatas 5:22",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    }
+  ],
+  "triste": [
+    {
+      "texto": "Cercano está Jehová a los quebrantados de corazón; y salvará a los contritos de espíritu.",
+      "referencia": "Salmos 34:18",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué dolor puedes llevar hoy al Señor en oración?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/34?lang=spa"
+    },
+    {
+      "texto": "Venid a mí todos los que estáis trabajados y cargados, que yo os haré descansar.",
+      "referencia": "Mateo 11:28",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué carga necesitas dejar por un momento en manos de Jesucristo?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=spa"
+    },
+    {
+      "texto": "Enjugará Dios toda lágrima de los ojos de ellos.",
+      "referencia": "Apocalipsis 21:4",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo cambia tu dolor al recordar la promesa de Dios?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/21?lang=spa"
+    },
+    {
+      "texto": "Llorad con los que lloran; sí, y consolad a los que necesitan de consuelo.",
+      "referencia": "Mosíah 18:9",
+      "fuente": "Libro de Mormón",
+      "reflexion": "¿A quién podrías permitir que te acompañe o consuele?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=spa"
+    },
+    {
+      "texto": "Él tomará sobre sí los dolores y las enfermedades de su pueblo.",
+      "referencia": "Alma 7:11",
+      "fuente": "Libro de Mormón — extracto breve",
+      "reflexion": "¿Qué significa para ti que Cristo conozca también tus dolores?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/7?lang=spa"
+    },
+    {
+      "texto": "El Señor ha oído tu oración y ha visto tus lágrimas.",
+      "referencia": "2 Reyes 20:5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué quisieras expresarle a Dios con total sinceridad?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/20?lang=spa"
+    },
+    {
+      "texto": "Dios enjugará toda lágrima de sus ojos; y ya no habrá muerte, ni habrá más llanto.",
+      "referencia": "Apocalipsis 21:4",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué esperanza futura te sostiene en este momento?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/21?lang=spa"
+    },
+    {
+      "texto": "Mi paz os doy: no como el mundo la da, yo os la doy.",
+      "referencia": "Juan 14:27",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué puedes hacer para buscar la paz que ofrece Cristo?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: el Salvador ofrece paz real; acudir a Él no significa que desaparezcan de inmediato las pruebas, sino que no las enfrentamos solos.",
+      "referencia": "Jeffrey R. Holland, «Como una vasija quebrada», conferencia general, octubre de 2013",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Qué apoyo espiritual o humano sería bueno buscar hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2013/10/like-a-broken-vessel?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: Dios no te ha olvidado; Su amor y Su ayuda pueden sostenerte mientras atraviesas una temporada difícil.",
+      "referencia": "Dieter F. Uchtdorf, «La esperanza de la luz de Dios», conferencia general, abril de 2013",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Qué señal de esperanza puedes buscar hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2013/04/the-hope-of-gods-light?lang=spa"
+    },
+    {
+      "texto": "Jehová es mi pastor; nada me faltará.",
+      "referencia": "Salmos 23:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "En el día que temo, yo en ti confío.",
+      "referencia": "Salmos 56:3",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Él sana a los quebrantados de corazón, y liga sus heridas.",
+      "referencia": "Salmos 147:3",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "No temas, que yo soy contigo; no desmayes, que yo soy tu Dios.",
+      "referencia": "Isaías 41:10",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Como aquel a quien consuela su madre, así os consolaré yo a vosotros.",
+      "referencia": "Isaías 66:13",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Echa sobre Jehová tu carga, y él te sustentará.",
+      "referencia": "Salmos 55:22",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El lloro puede durar una noche; mas a la mañana vendrá la alegría.",
+      "referencia": "Salmos 30:5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Bienaventurados los que lloran, porque ellos recibirán consolación.",
+      "referencia": "Mateo 5:4",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "No te desampararé, ni te dejaré.",
+      "referencia": "Hebreos 13:5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Jehová es bueno, fortaleza en el día de la angustia.",
+      "referencia": "Nahúm 1:7",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    }
+  ],
+  "emocionado": [
+    {
+      "texto": "Esfuérzate y sé valiente; no temas ni desmayes, porque Jehová tu Dios será contigo.",
+      "referencia": "Josué 1:9",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué paso puedes dar con valentía y confianza en Dios?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/1?lang=spa"
+    },
+    {
+      "texto": "Encomienda a Jehová tus obras, y tus pensamientos serán afirmados.",
+      "referencia": "Proverbios 16:3",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Has incluido al Señor en los planes que te entusiasman?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/prov/16?lang=spa"
+    },
+    {
+      "texto": "Si tenéis deseos de servir a Dios, sois llamados a la obra.",
+      "referencia": "Doctrina y Convenios 4:3",
+      "fuente": "Doctrina y Convenios",
+      "reflexion": "¿Cómo puedes convertir tu entusiasmo en servicio?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/4?lang=spa"
+    },
+    {
+      "texto": "No os canséis de hacer lo bueno, porque estáis poniendo los cimientos de una gran obra.",
+      "referencia": "Doctrina y Convenios 64:33",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿Qué puedes comenzar hoy y continuar con constancia?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/64?lang=spa"
+    },
+    {
+      "texto": "Iré y haré lo que el Señor ha mandado.",
+      "referencia": "1 Nefi 3:7",
+      "fuente": "Libro de Mormón — extracto breve",
+      "reflexion": "¿Qué meta puedes perseguir con fe y obediencia?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=spa"
+    },
+    {
+      "texto": "Cuando estáis al servicio de vuestros semejantes, solo estáis al servicio de vuestro Dios.",
+      "referencia": "Mosíah 2:17",
+      "fuente": "Libro de Mormón",
+      "reflexion": "¿A quién puedes incluir en tus planes y ayudar?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2?lang=spa"
+    },
+    {
+      "texto": "Todo lo puedo en Cristo que me fortalece.",
+      "referencia": "Filipenses 4:13",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿En qué aspecto necesitas apoyarte más en Cristo?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/philip/4?lang=spa"
+    },
+    {
+      "texto": "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
+      "referencia": "Mateo 7:7",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué debes buscar con fe, paciencia y esfuerzo?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/7?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: el Señor puede ampliar tus capacidades cuando avanzas con fe, haces tu parte y confías en Su tiempo.",
+      "referencia": "Dieter F. Uchtdorf, «El poder de un testimonio personal», conferencia general, octubre de 2006",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Qué talento puedes desarrollar para bendecir a otros?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2006/10/the-power-of-a-personal-testimony?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: no necesitas conocer todos los detalles del camino para dar el siguiente paso correcto con el Señor.",
+      "referencia": "Russell M. Nelson, «Revelación para la Iglesia, revelación para nuestras vidas», conferencia general, abril de 2018",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Cuál es el siguiente paso que sí puedes dar ahora?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=spa"
+    },
+    {
+      "texto": "Todo lo que te viniere a la mano para hacer, hazlo según tus fuerzas.",
+      "referencia": "Eclesiastés 9:10",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Encomienda a Jehová tu camino, y espera en él.",
+      "referencia": "Salmos 37:5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Los que esperan a Jehová tendrán nuevas fuerzas.",
+      "referencia": "Isaías 40:31",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "No nos cansemos, pues, de hacer bien.",
+      "referencia": "Gálatas 6:9",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Sé ejemplo de los fieles en palabra, conducta, amor, espíritu, fe y pureza.",
+      "referencia": "1 Timoteo 4:12",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El que es fiel en lo muy poco, también en lo más es fiel.",
+      "referencia": "Lucas 16:10",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Prosigo al blanco, al premio de la soberana vocación de Dios.",
+      "referencia": "Filipenses 3:14",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "No temas, porque yo estoy contigo.",
+      "referencia": "Isaías 43:5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Jehová cumplirá su propósito en mí.",
+      "referencia": "Salmos 138:8",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "La fe es la certeza de lo que se espera.",
+      "referencia": "Hebreos 11:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    }
+  ],
+  "enojado": [
+    {
+      "texto": "La blanda respuesta quita la ira; mas la palabra áspera hace subir el furor.",
+      "referencia": "Proverbios 15:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué respuesta tranquila podrías elegir antes de hablar?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/prov/15?lang=spa"
+    },
+    {
+      "texto": "Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo.",
+      "referencia": "Efesios 4:26",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué puedes resolver hoy sin herir a otra persona?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=spa"
+    },
+    {
+      "texto": "Todo hombre sea pronto para oír, tardío para hablar, tardío para airarse.",
+      "referencia": "Santiago 1:19",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Puedes escuchar primero antes de responder?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=spa"
+    },
+    {
+      "texto": "El amor es sufrido, es benigno; el amor no tiene envidia, no se irrita.",
+      "referencia": "1 Corintios 13:4–5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes expresar firmeza sin dejar de amar?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/13?lang=spa"
+    },
+    {
+      "texto": "Perdonaos unos a otros, así como Dios también os perdonó en Cristo.",
+      "referencia": "Efesios 4:32",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué paso pequeño puedes dar hacia el perdón?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=spa"
+    },
+    {
+      "texto": "No contenderéis unos con otros, sino que miraréis hacia adelante con un propósito.",
+      "referencia": "3 Nefi 11:28–29",
+      "fuente": "Libro de Mormón — pasaje sobre contención",
+      "reflexion": "¿Qué discusión puedes dejar de alimentar?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/11?lang=spa"
+    },
+    {
+      "texto": "El hombre natural es enemigo de Dios… y se vuelve como un niño: sumiso, manso, humilde, paciente, lleno de amor.",
+      "referencia": "Mosíah 3:19",
+      "fuente": "Libro de Mormón — extracto breve",
+      "reflexion": "¿Qué cualidad de Cristo necesitas practicar en este momento?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3?lang=spa"
+    },
+    {
+      "texto": "Cesad de contender unos con otros.",
+      "referencia": "Doctrina y Convenios 136:23",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿Qué puedes hacer para bajar la tensión en vez de aumentarla?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/136?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: el discipulado requiere controlar las reacciones y tratar a los demás con mansedumbre, incluso cuando hay desacuerdos.",
+      "referencia": "Dallin H. Oaks, «Amar a los demás y vivir con las diferencias», conferencia general, octubre de 2014",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Cómo puedes defender lo correcto sin tratar mal a alguien?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2014/10/loving-others-and-living-with-differences?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: la paz en el hogar y en nuestras relaciones se construye con paciencia, respeto y decisiones deliberadas.",
+      "referencia": "L. Tom Perry, «El poder de la liberación», conferencia general, abril de 2012",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Qué acción concreta puede traer más paz a tu entorno?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2012/04/the-power-of-deliverance?lang=spa"
+    },
+    {
+      "texto": "Mejor es el que tarda en airarse que el fuerte.",
+      "referencia": "Proverbios 16:32",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "La cordura del hombre detiene su furor.",
+      "referencia": "Proverbios 19:11",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "No te apresures en tu espíritu a enojarte.",
+      "referencia": "Eclesiastés 7:9",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El que tarda en airarse es grande de entendimiento.",
+      "referencia": "Proverbios 14:29",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Bendecid a los que os persiguen; bendecid y no maldigáis.",
+      "referencia": "Romanos 12:14",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "No seas vencido de lo malo; mas vence con el bien el mal.",
+      "referencia": "Romanos 12:21",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Soportándoos con paciencia los unos a los otros en amor.",
+      "referencia": "Efesios 4:2",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Vestíos de entrañable misericordia, benignidad, humildad, mansedumbre, tolerancia.",
+      "referencia": "Colosenses 3:12",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El que guarda su boca y su lengua, su alma guarda de angustias.",
+      "referencia": "Proverbios 21:23",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "La respuesta suave aplaca la ira.",
+      "referencia": "Proverbios 15:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    }
+  ],
+  "confundido": [
+    {
+      "texto": "Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia.",
+      "referencia": "Proverbios 3:5–6",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué decisión puedes llevar al Señor antes de tomarla?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/prov/3?lang=spa"
+    },
+    {
+      "texto": "Y si alguno de vosotros tiene falta de sabiduría, demándela a Dios.",
+      "referencia": "Santiago 1:5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué pregunta sincera necesitas hacer en oración?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=spa"
+    },
+    {
+      "texto": "Lámpara es a mis pies tu palabra, y lumbrera a mi camino.",
+      "referencia": "Salmos 119:105",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué principio de las Escrituras puede iluminar tu siguiente paso?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/119?lang=spa"
+    },
+    {
+      "texto": "El Espíritu Santo os mostrará todas las cosas que debéis hacer.",
+      "referencia": "2 Nefi 32:5",
+      "fuente": "Libro de Mormón",
+      "reflexion": "¿Qué necesitas hacer para escuchar mejor al Espíritu Santo?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/32?lang=spa"
+    },
+    {
+      "texto": "Por el poder del Espíritu Santo podréis conocer la verdad de todas las cosas.",
+      "referencia": "Moroni 10:5",
+      "fuente": "Libro de Mormón",
+      "reflexion": "¿Qué verdad necesitas buscar y confirmar por ti mismo?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/10?lang=spa"
+    },
+    {
+      "texto": "Estudia y aprende, y familiarízate con todos los libros buenos y con los idiomas.",
+      "referencia": "Doctrina y Convenios 90:15",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿Qué información confiable te falta para comprender mejor tu situación?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/90?lang=spa"
+    },
+    {
+      "texto": "Si pides, recibirás revelación tras revelación, conocimiento sobre conocimiento.",
+      "referencia": "Doctrina y Convenios 42:61",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿Puedes tener paciencia mientras recibes luz poco a poco?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/42?lang=spa"
+    },
+    {
+      "texto": "No os preocupéis por lo que habéis de decir; se os dará en la hora precisa.",
+      "referencia": "Doctrina y Convenios 84:85",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿Qué preocupación puedes reemplazar por preparación y confianza?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: la revelación personal se recibe al buscar al Señor con fe, estudiar, meditar y actuar según la luz recibida.",
+      "referencia": "Richard G. Scott, «Cómo obtener revelación e inspiración en tu vida personal», conferencia general, abril de 2012",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Qué hábito puede ayudarte a reconocer mejor la inspiración?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2012/04/how-to-obtain-revelation-and-inspiration-for-your-personal-life?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: cuando no veas todo el camino, sigue adelante con fe en Jesucristo y busca la guía que necesitas para el paso presente.",
+      "referencia": "Dieter F. Uchtdorf, «El camino del discípulo», conferencia general, abril de 2009",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Cuál es el paso correcto más cercano que puedes identificar?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2009/04/the-way-of-the-disciple?lang=spa"
+    },
+    {
+      "texto": "Reconócelo en todos tus caminos, y él enderezará tus veredas.",
+      "referencia": "Proverbios 3:6",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Tu palabra es verdad.",
+      "referencia": "Juan 17:17",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Llamarás, y Jehová responderá; clamarás, y dirá él: Heme aquí.",
+      "referencia": "Isaías 58:9",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Clama a mí, y te responderé, y te enseñaré cosas grandes.",
+      "referencia": "Jeremías 33:3",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El que tiene falta de sabiduría, pídala a Dios.",
+      "referencia": "Santiago 1:5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "La senda de los justos es como la luz de la aurora.",
+      "referencia": "Proverbios 4:18",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Dios no es Dios de confusión, sino de paz.",
+      "referencia": "1 Corintios 14:33",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "En quietud y en confianza será vuestra fortaleza.",
+      "referencia": "Isaías 30:15",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Enséñame, oh Jehová, tu camino; caminaré yo en tu verdad.",
+      "referencia": "Salmos 86:11",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "El que sigue justicia y misericordia hallará la vida.",
+      "referencia": "Proverbios 21:21",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    }
+  ],
+  "agradecido": [
+    {
+      "texto": "Dad gracias en todo; porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.",
+      "referencia": "1 Tesalonicenses 5:18",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué tres cosas puedes agradecer, incluso si tu día fue difícil?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-thes/5?lang=spa"
+    },
+    {
+      "texto": "Bendice, alma mía, a Jehová, y no olvides ninguno de sus beneficios.",
+      "referencia": "Salmos 103:2",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué bendición has recibido y quizás has dejado de notar?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=spa"
+    },
+    {
+      "texto": "¡Oh cuán grande es el plan de nuestro Dios!",
+      "referencia": "2 Nefi 9:13",
+      "fuente": "Libro de Mormón — extracto breve",
+      "reflexion": "¿Qué parte del plan de salvación despierta más gratitud en ti?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/9?lang=spa"
+    },
+    {
+      "texto": "Viviréis juntos en amor, de modo que lloraréis por los que mueran y, más particularmente, por los que no tengan esperanza.",
+      "referencia": "Mosíah 18:9",
+      "fuente": "Libro de Mormón — pasaje sobre servicio y compasión",
+      "reflexion": "¿Quién ha sido una bendición para ti y merece que se lo digas?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=spa"
+    },
+    {
+      "texto": "Y en nada ofende el hombre a Dios, ni contra ninguno está encendida su ira, sino contra aquellos que no confiesan su mano en todas las cosas.",
+      "referencia": "Doctrina y Convenios 59:21",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿En qué situación puedes reconocer la mano de Dios?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/59?lang=spa"
+    },
+    {
+      "texto": "El que recibe todas las cosas con gratitud será glorificado.",
+      "referencia": "Doctrina y Convenios 78:19",
+      "fuente": "Doctrina y Convenios — extracto breve",
+      "reflexion": "¿Cómo puedes practicar la gratitud de manera más constante?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/78?lang=spa"
+    },
+    {
+      "texto": "Alabad a Jehová, porque él es bueno; porque para siempre es su misericordia.",
+      "referencia": "Salmos 107:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué experiencia te recuerda la bondad del Señor?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/107?lang=spa"
+    },
+    {
+      "texto": "Y vivió Adán ciento treinta años, y engendró un hijo a su semejanza, conforme a su imagen, y llamó su nombre Set.",
+      "referencia": "Génesis 5:3",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Qué legado de fe y amor has recibido de tu familia o comunidad?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/5?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: la gratitud no es solo una reacción a lo bueno; puede convertirse en una forma de mirar la vida y reconocer a Dios.",
+      "referencia": "Dieter F. Uchtdorf, «Agradecidos en cualquier circunstancia», conferencia general, abril de 2014",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿Qué cambiaría en tu día si buscaras intencionalmente motivos para agradecer?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2014/04/grateful-in-any-circumstances?lang=spa"
+    },
+    {
+      "texto": "Síntesis del consejo: expresar gratitud a Dios y a las personas fortalece la fe y las relaciones.",
+      "referencia": "Thomas S. Monson, «El don divino de la gratitud», conferencia general, octubre de 2010",
+      "fuente": "Líder de la Iglesia — síntesis, no cita textual",
+      "reflexion": "¿A quién puedes agradecerle hoy de manera específica?",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2010/10/the-divine-gift-of-gratitude?lang=spa"
+    },
+    {
+      "texto": "Alabad a Jehová, porque él es bueno; porque para siempre es su misericordia.",
+      "referencia": "Salmos 136:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Bendice, alma mía, a Jehová, y bendiga todo mi ser su santo nombre.",
+      "referencia": "Salmos 103:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Te alabaré, oh Jehová, con todo mi corazón.",
+      "referencia": "Salmos 9:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Cantad alegres a Dios, habitantes de toda la tierra.",
+      "referencia": "Salmos 100:1",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Dad gracias al Señor, porque él es bueno.",
+      "referencia": "1 Crónicas 16:34",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "En todo dad gracias.",
+      "referencia": "1 Tesalonicenses 5:18",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Toda buena dádiva y todo don perfecto desciende de lo alto.",
+      "referencia": "Santiago 1:17",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Bendito sea el Dios y Padre de nuestro Señor Jesucristo.",
+      "referencia": "Efesios 1:3",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Mi copa está rebosando.",
+      "referencia": "Salmos 23:5",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    },
+    {
+      "texto": "Alabaré yo el nombre de Dios con cántico.",
+      "referencia": "Salmos 69:30",
+      "fuente": "Biblia — Reina-Valera 1909",
+      "reflexion": "¿Cómo puedes aplicar este principio a lo que estás viviendo hoy?",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures?lang=spa"
+    }
+  ]
+}
